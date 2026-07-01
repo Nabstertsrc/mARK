@@ -1,0 +1,22 @@
+{
+  "name": "mark-platform",
+  "version": "1.0.0",
+  "description": "mARK — Market Access & Retail Knowledge: Bridging SA's informal retail supply chain gap",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@googlemaps/js-api-loader": "^2.1.1",
+    "@supabase/supabase-js": "^2.108.2",
+    "chart.js": "^4.4.7",
+    "leaflet": "^1.9.4",
+    "lucide": "^0.468.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
